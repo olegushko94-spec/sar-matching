@@ -1,0 +1,86 @@
+{
+  "scene_3": {
+    "scene": 3,
+    "epsg": 32632,
+    "size": 21472305591,
+    "ranges": {
+      "3_50.ins": [
+        0,
+        5815679
+      ],
+      "3_50.radar": [
+        2497024503,
+        2523727325
+      ],
+      "3_50.end": [
+        21469305591,
+        21472305590
+      ]
+    },
+    "item": "S1D_IW_GRDH_1SDV_20260623T052552_20260623T052617_003359_005E70_rtc",
+    "sha256": {
+      "3_50.end": "ac413a1bd7488af655f45ec377ae54d06742bccfa70203ff5b431a1887760156",
+      "3_50.ins": "645aaec406dc590ae890a5b5e2fd44dc8be72962aed072dbf946d68e5f272a97",
+      "3_50.radar": "1d2a0d9ad853225dcd81ced72b28d55824f3b58b88f023461813c20c57ea3958",
+      "tf_ins_lidar.json": "fa8581b6da15a9f62c8eeec1b395e1b2f6b34d8d1e29655575a361bd9f646468",
+      "tf_lidar_radar_left.json": "9b2432f4181a6445b6ddbe9008163ae4a02c38e4e1753a85f3c2c2e3b1fbe6a6",
+      "tf_lidar_radar_right.json": "0d5460ff1758f8f7b11e2e09b21b762035b0aef740bfcc1a391b3fdb60bd35db"
+    }
+  },
+  "scene_3_prior": {
+    "scene": 3,
+    "epsg": 32633,
+    "size": 21472305591,
+    "ranges": {
+      "3_50.ins": [
+        0,
+        5815679
+      ],
+      "3_50.radar": [
+        2497024503,
+        2523727325
+      ],
+      "3_50.end": [
+        21469305591,
+        21472305590
+      ]
+    },
+    "item": "S1A_IW_GRDH_1SDV_20260619T165935_20260619T170000_065041_08329C_rtc",
+    "sha256": {
+      "3_50.end": "ac413a1bd7488af655f45ec377ae54d06742bccfa70203ff5b431a1887760156",
+      "3_50.ins": "645aaec406dc590ae890a5b5e2fd44dc8be72962aed072dbf946d68e5f272a97",
+      "3_50.radar": "1d2a0d9ad853225dcd81ced72b28d55824f3b58b88f023461813c20c57ea3958",
+      "tf_ins_lidar.json": "fa8581b6da15a9f62c8eeec1b395e1b2f6b34d8d1e29655575a361bd9f646468",
+      "tf_lidar_radar_left.json": "9b2432f4181a6445b6ddbe9008163ae4a02c38e4e1753a85f3c2c2e3b1fbe6a6",
+      "tf_lidar_radar_right.json": "0d5460ff1758f8f7b11e2e09b21b762035b0aef740bfcc1a391b3fdb60bd35db"
+    }
+  },
+  "scene_4": {
+    "scene": 4,
+    "epsg": 32633,
+    "size": 19167260860,
+    "ranges": {
+      "4_50.ins": [
+        0,
+        4919223
+      ],
+      "4_50.radar": [
+        2372420606,
+        2397913215
+      ],
+      "4_50.end": [
+        19164260860,
+        19167260859
+      ]
+    },
+    "item": "S1D_IW_GRDH_1SDV_20260708T165835_20260708T165900_003585_0065F9_rtc",
+    "sha256": {
+      "4_50.end": "9cb4297fdd204419ab4a1705c25cf8eb2d5d8109007ad5e8c9ff643d3378444c",
+      "4_50.ins": "529006f4df716f3ded711f53f720d4cddd512012349f109eefaa9a0c6d004de5",
+      "4_50.radar": "bbf8c872b23843bfeb80f71dfaee8a1fc5e67fd66c6821f3d673aea24eefa4b7",
+      "tf_ins_lidar.json": "fa8581b6da15a9f62c8eeec1b395e1b2f6b34d8d1e29655575a361bd9f646468",
+      "tf_lidar_radar_left.json": "9b2432f4181a6445b6ddbe9008163ae4a02c38e4e1753a85f3c2c2e3b1fbe6a6",
+      "tf_lidar_radar_right.json": "0d5460ff1758f8f7b11e2e09b21b762035b0aef740bfcc1a391b3fdb60bd35db"
+    }
+  }
+}
